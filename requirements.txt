@@ -1,0 +1,10 @@
+# pinned to the versions verified working on Python 3.14 (2026-11-04)
+# (pandas brings numpy in itself — no need to name it here)
+pandas==3.1.1
+openpyxl==3.1.5
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+jupyterlab==4.6.5
+msoffcrypto-tool==6.1.0
