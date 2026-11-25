@@ -22,13 +22,13 @@ pip install -r requirements.txt
 python -m ipykernel install --user --name cp5305 --display-name "Python 3 (CPSC 5305)"
 ```
 
-Run all cells of `notebooks/01_data_cleaning.ipynb` with the "Python 3
+Run all cells of `notebooks/data_cleaning.ipynb` with the "Python 3
 (CPSC 5305)" kernel, or at the repo root:
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace \
   --ExecutePreprocessor.kernel_name=cp5305 \
-  --ExecutePreprocessor.timeout=900 notebooks/01_data_cleaning.ipynb
+  --ExecutePreprocessor.timeout=900 notebooks/data_cleaning.ipynb
 ```
 
 Run the notebook from the repo root. It writes the cleaned CSVs to
